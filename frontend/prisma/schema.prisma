@@ -1,0 +1,17 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Report {
+  id          String   @id @default(uuid())
+  path        String
+  totalFiles  Int
+  totalSize   Float
+  content     String   // JSON stringified scan results
+  createdAt   DateTime @default(now())
+}

@@ -1,0 +1,27 @@
+# Dark Data Detective - System Requirements (STABLE BRANCH)
+
+## Frontend Dependencies (Node.js/npm)
+electron: ^41.0.0
+vite: ^8.0.0
+react: ^19.0.0
+tailwindcss: ^3.4.17
+postcss: ^8.4.49
+autoprefixer: ^10.4.20
+framer-motion: ^12.0.0
+recharts: ^3.0.0
+@dnd-kit/core: ^6.3.1
+lucide-react: ^1.8.0
+prisma: ^5.22.0
+@prisma/client: ^5.22.0
+
+## OS Level Access
+Node.js: v22+
+File System Access: Native fs.promises for Recursive Scanning & Unlink (Purge)
+Database: Local SQLite (Prisma ORM)
+
+## Design Palette
+Background: #080808 (Inspiration Obsidian)
+Primary Accent: #a78bfa (Lavender)
+Secondary Accent: #c084fc (Purple)
+Warning Accent: #f472b6 (Pink)
+Success Accent: #10b981 (Emerald)
